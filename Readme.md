@@ -29,7 +29,7 @@
 * [Eclipse RCPTT](https://eclipse.dev/rcptt/), [Eclipse DLTK](https://eclipse.dev/dltk/)
 
 Другие проекты:
-* [Personal Huly Fork](https://github.com/kon-fusion/platform) - Huly всё в одном, с экспериментами.
+* [Personal Huly Fork](https://github.com/haiodo/platform) - Huly всё в одном, с экспериментами.
 * [OOP](https://github.com/haiodo/oop) - курс и задачи по объектно-ориентированному программированию в НГУ.
 * [Блог](https://github.com/haiodo/blog) - материалы блога [haiodo.github.io](https://haiodo.github.io).
 
